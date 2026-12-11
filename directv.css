@@ -89,17 +89,17 @@ nav{
 
 /*CONTACTOS*/
 
-.contactos{
+.contactos1{
     background:#1E293B;
     border-radius:20px;
     padding:25px;
     margin-top:30px;
 }
 
-.contactos h1{
+.contactos1 h1{
     margin-bottom:15px;
 }
 
-.contactos p{
+.contactos1 p{
     margin-bottom:10px;
 }
